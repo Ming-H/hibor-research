@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# 本机状态(令牌缓存等,永不入库)
+state/
