@@ -6,7 +6,7 @@
 
 ## 为什么需要它
 
-慧博（hibor.com.cn）聚合了全市场券商研报，但只在 Mac 客户端里好用，且免费账号无法批量浏览摘要。本 skill 把「关键词 → 研报清单 + 每篇摘要全文（CSV/MD/JSON）」变成一条命令，供人或 AI Agent 直接消费——是 Claude Code 投研体系的**观点数据源**。
+慧博（hibor.com.cn）聚合了全市场券商研报，但只在 Mac 客户端里好用，且免费账号无法批量浏览摘要。本 skill 把「关键词 → 研报清单 + 每篇摘要全文（CSV/MD/JSON）」变成一条命令，供人或 AI Agent 直接消费——是 invest 技能族 L2 文档数据层的**研报观点源**（与 cninfo-disclosure 的 PDF 底座并列；L1 为官方结构化数据）。
 
 ## 功能
 

@@ -12,7 +12,7 @@ license: Complete terms in LICENSE.txt
 
 ## 技能定位
 
-**数据源层** skill——invest 技能族的取数上游之一：
+**invest 族 L2 文档数据层**成员（2026-12-08 收编）——与 cninfo-disclosure 并列：
 
 | 数据源 skill | 覆盖 | 本技能 |
 |---|---|---|
